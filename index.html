@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#7a1f2b">
+<meta name="theme-color" content="#1d4e9e">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Las Rozas">
@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="icon-192.png">
 <style>
   :root{
-    --vino:#7a1f2b; --vino2:#561520; --crema:#fbf5e9; --papel:#fffdf8;
+    --vino:#1d4e9e; --vino2:#143a78; --crema:#fbf5e9; --papel:#fffdf8;
     --mostaza:#d9a21b; --tinta:#2b2220; --gris:#6f625c; --linea:#e6dac4; --verde:#2f6b3f;
   }
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -80,7 +80,7 @@
   .tapa .det{font-size:.95rem;margin-top:3px}
   .datos{font-size:.95rem;color:var(--tinta);margin:8px 0}
   .datos div{margin:2px 0}
-  .aviso{font-size:.9rem;background:#f6e8ea;border-left:4px solid var(--vino);padding:8px 10px;border-radius:6px;margin:8px 0}
+  .aviso{font-size:.9rem;background:#e6edf8;border-left:4px solid var(--vino);padding:8px 10px;border-radius:6px;margin:8px 0}
   details{margin-top:8px}
   summary{cursor:pointer;font-weight:700;color:var(--vino);padding:10px 0;min-height:44px;font-size:1rem}
   details p{margin:6px 0}
@@ -102,7 +102,7 @@
   .num.mas{font-size:1.5rem}
   .webin{margin:8px 0}
   .indice{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
-  .bbtn{display:block;width:100%;text-align:left;background:var(--papel);border:2px solid var(--linea);border-left:10px solid var(--c,#7a1f2b);
+  .bbtn{display:block;width:100%;text-align:left;background:var(--papel);border:2px solid var(--linea);border-left:10px solid var(--c,#1d4e9e);
     border-radius:12px;padding:10px 12px;color:inherit;font-size:1rem;min-height:64px}
   .bbtn:active{background:#f6ecd6}
   .bbtn b{display:block;font-size:1.02rem;line-height:1.2;color:var(--tinta)}
@@ -123,7 +123,7 @@
   .tramo{margin:2px 0 2px 20px;padding-left:18px;border-left:4px dotted var(--mostaza);color:var(--gris);font-size:.9rem;min-height:30px;display:flex;align-items:center}
   .desc{margin:8px 0;font-size:1rem}
   .menu .tile{position:relative;padding-right:56px;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
-  .asa{position:absolute;right:0;top:0;bottom:0;width:52px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;color:#c9a3a8;touch-action:none;cursor:grab}
+  .asa{position:absolute;right:0;top:0;bottom:0;width:52px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;color:#9aa5bf;touch-action:none;cursor:grab}
   .tile.arrastrando{opacity:.92;box-shadow:0 8px 22px rgba(0,0,0,.28);transform:scale(1.02);z-index:5;position:relative}
   body.moviendo{overflow:hidden}
   #inicio .hero{padding:10px 8px 0}
@@ -1392,7 +1392,7 @@ function idP(r,i){ return r.paradas[i].id; }
 function rutasP(){
   var l = PASEOS.filter(function(r){return !OCULTOS[r.id];});
   EXTRAS.filter(function(x){return x.sec==="paseos";}).forEach(function(x){
-    l.push({id:x.id, x:true, color:"#7a1f2b", nombre:x.nombre, corto:x.nombre, intro:x.det||"", paradas:[]});
+    l.push({id:x.id, x:true, color:"#1d4e9e", nombre:x.nombre, corto:x.nombre, intro:x.det||"", paradas:[]});
   });
   return l.map(function(r){
     var extra = EXTRAS.filter(function(x){return x.sec==="paradas" && x.ruta===r.id;}).map(function(x){
